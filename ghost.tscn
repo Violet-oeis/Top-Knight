@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://dle4557agujs4"]
+
+[ext_resource type="Script" uid="uid://qe2x6vmnea84" path="res://flytrap.gd" id="1_6attn"]
+[ext_resource type="Texture2D" uid="uid://bnyecurxtep3g" path="res://assets/ghost.png" id="2_6attn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6attn"]
+radius = 15.297058
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_obmiq"]
+atlas = ExtResource("2_6attn")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xtt71"]
+atlas = ExtResource("2_6attn")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kjq22"]
+atlas = ExtResource("2_6attn")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hiw70"]
+atlas = ExtResource("2_6attn")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tu74e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_obmiq")
+}],
+"loop": 1,
+"name": &"die",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xtt71")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kjq22")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hiw70")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[node name="Flytrap" type="RigidBody2D" unique_id=771888702 node_paths=PackedStringArray("sprite")]
+mass = 0.1
+gravity_scale = 0.0
+lock_rotation = true
+script = ExtResource("1_6attn")
+sprite = NodePath("AnimatedSprite2D")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1759481101]
+shape = SubResource("CircleShape2D_6attn")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1371346496]
+sprite_frames = SubResource("SpriteFrames_tu74e")
+animation = &"walk"
+autoplay = "walk"

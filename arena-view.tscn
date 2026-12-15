@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cygnexbjdpq0r"]
+
+[ext_resource type="Script" uid="uid://hq2ay81ye1k6" path="res://arena_view.gd" id="1_fpra1"]
+[ext_resource type="PackedScene" uid="uid://dpm7bu5b5jaiu" path="res://arena.tscn" id="2_xx7ek"]
+
+[node name="Arena View" type="SubViewport" unique_id=527356150]
+handle_input_locally = false
+canvas_item_default_texture_filter = 0
+size = Vector2i(256, 256)
+size_2d_override = Vector2i(256, 256)
+size_2d_override_stretch = true
+render_target_update_mode = 4
+script = ExtResource("1_fpra1")
+
+[node name="Arena" parent="." unique_id=787713484 instance=ExtResource("2_xx7ek")]
+unique_name_in_owner = true

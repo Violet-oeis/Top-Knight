@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c253kb6ds1fvb"]
+
+[ext_resource type="Script" uid="uid://c7ddkbakewj5i" path="res://upgrade.gd" id="1_g2cgu"]
+
+[node name="Upgrade" type="HBoxContainer" unique_id=77812569]
+script = ExtResource("1_g2cgu")
+
+[node name="Button" type="Button" parent="." unique_id=581765124]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "filler"
+
+[node name="Label" type="Label" parent="." unique_id=189420113]
+layout_mode = 2
+text = "Cost: 0"
+
+[connection signal="button_up" from="Button" to="." method="_on_upgrade_button_up"]

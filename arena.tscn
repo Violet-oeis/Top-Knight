@@ -1,0 +1,307 @@
+[gd_scene format=3 uid="uid://dpm7bu5b5jaiu"]
+
+[ext_resource type="Script" uid="uid://d1nxikjjlwum5" path="res://arena.gd" id="1_ubfh8"]
+[ext_resource type="Script" uid="uid://cr8gyyrsakapu" path="res://swordsman.gd" id="2_444vf"]
+[ext_resource type="Texture2D" uid="uid://bkpcm5vdh1qvu" path="res://assets/spinguy.png" id="3_h0wof"]
+[ext_resource type="Texture2D" uid="uid://bq0nlp3fqlu0p" path="res://assets/greatsword.png" id="4_fu4bq"]
+[ext_resource type="Texture2D" uid="uid://b1fcwqemvq4p8" path="res://assets/spinguy_body.png" id="4_sbb53"]
+[ext_resource type="Texture2D" uid="uid://dg8f6kp5qtoik" path="res://assets/greatsword_section.png" id="6_n068f"]
+[ext_resource type="Texture2D" uid="uid://cj76dry04sihn" path="res://assets/spinguy_head.png" id="6_pbtuc"]
+[ext_resource type="Texture2D" uid="uid://bd1nvimurkrpe" path="res://assets/greatsword_hilt.png" id="7_g8a64"]
+[ext_resource type="Texture2D" uid="uid://72ugug420grq" path="res://assets/greatsword_shine.png" id="8_uvldv"]
+[ext_resource type="Texture2D" uid="uid://cp8c7avldh2mk" path="res://assets/greatsword_point.png" id="9_nb1nt"]
+[ext_resource type="Script" uid="uid://ctnsxrbjnirdu" path="res://mob_spawner.gd" id="11_g8a64"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_sbb53"]
+bounce = 1.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_27ga2"]
+size = Vector2(241, 689)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h0wof"]
+size = Vector2(689, 182)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xl0j7"]
+size = Vector2(235, 658)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fu4bq"]
+size = Vector2(579, 238.5)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tu74e"]
+radius = 15.297058
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sbb53"]
+atlas = ExtResource("3_h0wof")
+region = Rect2(304, 43, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pbtuc"]
+atlas = ExtResource("3_h0wof")
+region = Rect2(48, 43, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yokb4"]
+atlas = ExtResource("3_h0wof")
+region = Rect2(176, 43, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tu74e"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"look east",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sbb53")
+}],
+"loop": 1,
+"name": &"look north",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pbtuc")
+}],
+"loop": 1,
+"name": &"look south",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yokb4")
+}],
+"loop": 1,
+"name": &"look west",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_35c7g"]
+atlas = ExtResource("4_sbb53")
+region = Rect2(432, 43, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n068f"]
+atlas = ExtResource("4_sbb53")
+region = Rect2(304, 43, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g8a64"]
+atlas = ExtResource("4_sbb53")
+region = Rect2(48, 43, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvldv"]
+atlas = ExtResource("4_sbb53")
+region = Rect2(176, 43, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xl0j7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_35c7g")
+}],
+"loop": 1,
+"name": &"look east",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n068f")
+}],
+"loop": 1,
+"name": &"look north",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g8a64")
+}],
+"loop": 1,
+"name": &"look south",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvldv")
+}],
+"loop": 1,
+"name": &"look west",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6lkhw"]
+size = Vector2(8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nb1nt"]
+atlas = ExtResource("6_pbtuc")
+region = Rect2(432, 43, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u834y"]
+atlas = ExtResource("6_pbtuc")
+region = Rect2(304, 43, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w3v2p"]
+atlas = ExtResource("6_pbtuc")
+region = Rect2(48, 43, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1s3fb"]
+atlas = ExtResource("6_pbtuc")
+region = Rect2(176, 43, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6lkhw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nb1nt")
+}],
+"loop": 1,
+"name": &"look east",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u834y")
+}],
+"loop": 1,
+"name": &"look north",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w3v2p")
+}],
+"loop": 1,
+"name": &"look south",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1s3fb")
+}],
+"loop": 1,
+"name": &"look west",
+"speed": 5.0
+}]
+
+[node name="Arena" type="Node2D" unique_id=787713484]
+y_sort_enabled = true
+script = ExtResource("1_ubfh8")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1584204826]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=402066454]
+layout_mode = 2
+text = "hello"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label2" type="Label" parent="VBoxContainer" unique_id=760694001]
+layout_mode = 2
+text = "hello"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label3" type="Label" parent="VBoxContainer" unique_id=1673722452]
+layout_mode = 2
+text = "hello"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label4" type="Label" parent="VBoxContainer" unique_id=57425431]
+layout_mode = 2
+text = "hello"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label5" type="Label" parent="VBoxContainer" unique_id=1265352686]
+layout_mode = 2
+text = "hello"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label6" type="Label" parent="VBoxContainer" unique_id=1350467044]
+layout_mode = 2
+text = "hello"
+metadata/_edit_use_anchors_ = true
+
+[node name="walls" type="StaticBody2D" parent="." unique_id=412607179]
+physics_material_override = SubResource("PhysicsMaterial_sbb53")
+
+[node name="EastWall" type="CollisionShape2D" parent="walls" unique_id=562213952]
+position = Vector2(358, 132)
+shape = SubResource("RectangleShape2D_27ga2")
+
+[node name="SouthWall" type="CollisionShape2D" parent="walls" unique_id=299920340]
+position = Vector2(156, 313)
+shape = SubResource("RectangleShape2D_h0wof")
+
+[node name="WestWall" type="CollisionShape2D" parent="walls" unique_id=929365518]
+position = Vector2(-104.5, 217)
+shape = SubResource("RectangleShape2D_xl0j7")
+
+[node name="NorthWall" type="CollisionShape2D" parent="walls" unique_id=228545084]
+position = Vector2(284.5, -101.75)
+shape = SubResource("RectangleShape2D_fu4bq")
+
+[node name="Swordsman" type="RigidBody2D" parent="." unique_id=2115067190]
+position = Vector2(131, 83)
+mass = 10.0
+gravity_scale = 0.0
+script = ExtResource("2_444vf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Swordsman" unique_id=1062199446]
+shape = SubResource("CircleShape2D_tu74e")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Swordsman" unique_id=1996728606]
+visible = false
+sprite_frames = SubResource("SpriteFrames_tu74e")
+animation = &"look south"
+
+[node name="Body" type="AnimatedSprite2D" parent="Swordsman" unique_id=346999140]
+sprite_frames = SubResource("SpriteFrames_xl0j7")
+animation = &"look east"
+
+[node name="Sword" type="RigidBody2D" parent="Swordsman" unique_id=242068590]
+gravity_scale = 0.0
+contact_monitor = true
+max_contacts_reported = 16
+
+[node name="GreatswordCollider" type="CollisionShape2D" parent="Swordsman/Sword" unique_id=1919295372]
+position = Vector2(0, 25)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_6lkhw")
+
+[node name="Greatsword" type="Sprite2D" parent="Swordsman/Sword" unique_id=1533129117]
+visible = false
+position = Vector2(0, 28)
+texture = ExtResource("4_fu4bq")
+
+[node name="GreatswordSection" type="Sprite2D" parent="Swordsman/Sword" unique_id=1946168601]
+texture_repeat = 2
+position = Vector2(0, 22.5)
+texture = ExtResource("6_n068f")
+region_enabled = true
+region_rect = Rect2(0, 0, 14, 3)
+
+[node name="GreatswordHilt" type="Sprite2D" parent="Swordsman/Sword" unique_id=597432755]
+position = Vector2(0, 28)
+texture = ExtResource("7_g8a64")
+
+[node name="GreatswordShine" type="Sprite2D" parent="Swordsman/Sword" unique_id=2092087405]
+visible = false
+position = Vector2(0, 26)
+texture = ExtResource("8_uvldv")
+
+[node name="GreatswordPoint" type="Sprite2D" parent="Swordsman/Sword" unique_id=318415193]
+position = Vector2(0, 3)
+texture = ExtResource("9_nb1nt")
+
+[node name="Head" type="AnimatedSprite2D" parent="Swordsman" unique_id=179352541]
+sprite_frames = SubResource("SpriteFrames_6lkhw")
+animation = &"look south"
+
+[node name="PinJoint2D" type="PinJoint2D" parent="Swordsman" unique_id=205121076]
+node_a = NodePath("..")
+node_b = NodePath("../Sword")
+motor_enabled = true
+
+[node name="MonsterSpawner" type="Node2D" parent="." unique_id=915985795 node_paths=PackedStringArray("target_for_movement")]
+y_sort_enabled = true
+script = ExtResource("11_g8a64")
+target_for_movement = NodePath("../Swordsman")
+
+[node name="Timer" type="Timer" parent="MonsterSpawner" unique_id=324404928]
+autostart = true
