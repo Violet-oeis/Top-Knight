@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cf5c0w8tb8ftn"]
 
 [ext_resource type="Script" uid="uid://qe2x6vmnea84" path="res://flytrap.gd" id="1_a8li8"]
+[ext_resource type="PackedScene" uid="uid://h4iuvt3ss5t5" path="res://plant_soul.tscn" id="2_a151n"]
 [ext_resource type="Texture2D" uid="uid://c4jqh1gld80sw" path="res://assets/flytrap.png" id="2_gnf4q"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_a8li8"]
@@ -45,6 +46,7 @@ mass = 0.1
 gravity_scale = 0.0
 lock_rotation = true
 script = ExtResource("1_a8li8")
+game_resource = ExtResource("2_a151n")
 sprite = NodePath("AnimatedSprite2D")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1061272738]

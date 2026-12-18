@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bgvqpe0pch0qy"]
+
+[ext_resource type="Script" uid="uid://d2e1oi08n8h7k" path="res://undead_soul.gd" id="1_s0upf"]
+[ext_resource type="Texture2D" uid="uid://dawulh0gnlyfr" path="res://assets/undead_soul.png" id="2_s0upf"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tu74e"]
+
+[node name="Node2D" type="Area2D" unique_id=860688352]
+script = ExtResource("1_s0upf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=87669996]
+shape = SubResource("CircleShape2D_tu74e")
+
+[node name="PlantSoul" type="Sprite2D" parent="." unique_id=1371888781]
+texture = ExtResource("2_s0upf")

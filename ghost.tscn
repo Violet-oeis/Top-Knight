@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://qe2x6vmnea84" path="res://flytrap.gd" id="1_6attn"]
 [ext_resource type="Texture2D" uid="uid://bnyecurxtep3g" path="res://assets/ghost.png" id="2_6attn"]
+[ext_resource type="PackedScene" uid="uid://bgvqpe0pch0qy" path="res://undead_soul.tscn" id="2_obmiq"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_6attn"]
 radius = 15.297058
@@ -47,11 +48,12 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="Flytrap" type="RigidBody2D" unique_id=771888702 node_paths=PackedStringArray("sprite")]
+[node name="Ghost" type="RigidBody2D" unique_id=771888702 node_paths=PackedStringArray("sprite")]
 mass = 0.1
 gravity_scale = 0.0
 lock_rotation = true
 script = ExtResource("1_6attn")
+game_resource = ExtResource("2_obmiq")
 sprite = NodePath("AnimatedSprite2D")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1759481101]

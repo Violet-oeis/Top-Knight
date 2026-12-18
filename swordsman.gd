@@ -20,6 +20,8 @@ class_name Swordsman
 @onready var sword: RigidBody2D = $Sword
 @onready var body: AnimatedSprite2D = $Body
 
+@onready var area_2d: Area2D = $Area2D
+
 
 var movement_speed = 0
 var spin_speed = 0
@@ -55,9 +57,12 @@ func _physics_process(_delta: float) -> void:
 		head.play("look east")
 		body.play("look east")
 		
-	for body in sword.get_colliding_bodies():
-		if body is Mob:
-			body.damage()
+	for object in sword.get_colliding_bodies():
+		if object is Mob:
+			object.damage()
+	for object in area_2d.get_overlapping_areas():
+		if object is GameResource:
+			object.collect()
 
 func  _process(_delta: float) -> void:
 	pass

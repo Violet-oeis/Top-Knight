@@ -2,41 +2,32 @@
 
 [ext_resource type="Script" uid="uid://lbq31vu56p3t" path="res://game_ui.gd" id="1_ue6oa"]
 [ext_resource type="PackedScene" uid="uid://cygnexbjdpq0r" path="res://arena-view.tscn" id="2_oaw30"]
+[ext_resource type="Script" uid="uid://dc6ihv8kg8758" path="res://resources_tracker.gd" id="2_obik5"]
 [ext_resource type="PackedScene" uid="uid://c253kb6ds1fvb" path="res://upgrade.tscn" id="3_mj8uy"]
 [ext_resource type="Script" uid="uid://rs2q6vbxc246" path="res://upgrade_affect.gd" id="4_3rlp6"]
+[ext_resource type="Script" uid="uid://dbucrsbt8lobk" path="res://plant_soul_label.gd" id="4_xlnb1"]
+[ext_resource type="Script" uid="uid://tj6wvg7avia6" path="res://undead_soul_label.gd" id="5_vealc"]
 
-[sub_resource type="Curve" id="Curve_3rlp6"]
-_limits = [0.0, 513.79, 0.0, 20.0]
-_data = [Vector2(0, 0), 0.0, 33.038734, 0, 0, Vector2(7.379033, 243.79391), 6.245346, 6.245346, 0, 0, Vector2(14.879034, 290.50208), 2.8570206, 2.8570206, 0, 0, Vector2(20, 472.77792), 0.0, 0.0, 0, 0]
-point_count = 4
+[sub_resource type="Curve" id="Curve_27ga2"]
+_limits = [0.0, 200.0, 0.0, 20.0]
+_data = [Vector2(0, 50), 0.0, 3.7588682, 0, 0, Vector2(20, 200), 0.0, 0.0, 0, 0]
+point_count = 2
 
-[sub_resource type="Resource" id="Resource_mj8uy"]
+[sub_resource type="Resource" id="Resource_444vf"]
 script = ExtResource("4_3rlp6")
-value_graph = SubResource("Curve_3rlp6")
+value_name = 3
+value_graph = SubResource("Curve_27ga2")
 metadata/_custom_type_script = "uid://rs2q6vbxc246"
 
-[sub_resource type="Curve" id="Curve_6lkhw"]
+[sub_resource type="Curve" id="Curve_d6n2q"]
+_limits = [0.0, 100.0, 1.0, 20.0]
+_data = [Vector2(1, 0), 0.0, 3.7588682, 0, 0, Vector2(20, 100), 0.0, 0.0, 0, 0]
+point_count = 2
 
-[sub_resource type="Curve" id="Curve_xl0j7"]
-_limits = [0.0, 10.0, 0.0, 50.0]
-_data = [Vector2(0, 1), 0.0, 0.0, 0, 1, Vector2(40, 1), -0.00057222904, 17.34241, 0, 1, Vector2(40.51896, 10), 17.34241, 0.0, 1, 1, Vector2(50, 10), 0.0, 0.0, 1, 0]
-point_count = 4
-
-[sub_resource type="Resource" id="Resource_tu74e"]
+[sub_resource type="Resource" id="Resource_3rlp6"]
 script = ExtResource("4_3rlp6")
-value_name = 2
-value_graph = SubResource("Curve_xl0j7")
-metadata/_custom_type_script = "uid://rs2q6vbxc246"
-
-[sub_resource type="Curve" id="Curve_xlnb1"]
-_limits = [0.0, 20.0, 0.0, 20.0]
-_data = [Vector2(0, 0), 0.0, 2.3469453, 0, 0, Vector2(9.954953, 10.769231), 0.31362462, 0.31362462, 0, 0, Vector2(20, 20), 0.0, 0.0, 0, 0]
-point_count = 3
-
-[sub_resource type="Resource" id="Resource_vealc"]
-script = ExtResource("4_3rlp6")
-value_name = 1
-value_graph = SubResource("Curve_xlnb1")
+value_name = 5
+value_graph = SubResource("Curve_27ga2")
 metadata/_custom_type_script = "uid://rs2q6vbxc246"
 
 [sub_resource type="Curve" id="Curve_obik5"]
@@ -50,10 +41,10 @@ value_name = 4
 value_graph = SubResource("Curve_obik5")
 metadata/_custom_type_script = "uid://rs2q6vbxc246"
 
-[sub_resource type="Curve" id="Curve_tu74e"]
-_limits = [0.0, 100.0, 0.0, 20.0]
-_data = [Vector2(0, 57.06941), 0.0, 0.0, 0, 0, Vector2(9.018692, 71.20822), 0.31362462, 0.31362462, 0, 0, Vector2(20, 87.91774), 0.0, 0.0, 0, 0]
-point_count = 3
+[sub_resource type="Curve" id="Curve_5wnrh"]
+_limits = [0.0, 200.0, 0.0, 20.0]
+_data = [Vector2(0, 50), 0.0, 3.7588682, 0, 0, Vector2(20, 200), 0.0, 0.0, 0, 0]
+point_count = 2
 
 [sub_resource type="Curve" id="Curve_vealc"]
 _limits = [3.0, 64.0, 0.0, 20.0]
@@ -66,21 +57,36 @@ value_name = 1
 value_graph = SubResource("Curve_vealc")
 metadata/_custom_type_script = "uid://rs2q6vbxc246"
 
-[sub_resource type="Curve" id="Curve_27ga2"]
-_limits = [0.0, 200.0, 0.0, 20.0]
-_data = [Vector2(0, 50), 0.0, 3.7588682, 0, 0, Vector2(20, 200), 0.0, 0.0, 0, 0]
-point_count = 2
+[sub_resource type="Curve" id="Curve_ltg2s"]
+_limits = [0.0, 64.0, 1.0, 20.0]
+_data = [Vector2(1, 0), 0.0, 1.0212927, 0, 0, Vector2(10.248756, 32.24658), 2.2524393, 2.2524393, 0, 0, Vector2(20, 64), 0.0, 0.0, 0, 0]
+point_count = 3
 
-[sub_resource type="Resource" id="Resource_444vf"]
+[sub_resource type="Curve" id="Curve_xlnb1"]
+_limits = [0.0, 20.0, 0.0, 20.0]
+_data = [Vector2(0, 0), 0.0, 2.3469453, 0, 0, Vector2(9.954953, 10.769231), 0.31362462, 0.31362462, 0, 0, Vector2(20, 20), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Resource" id="Resource_vealc"]
 script = ExtResource("4_3rlp6")
-value_name = 3
-value_graph = SubResource("Curve_27ga2")
+value_name = 1
+value_graph = SubResource("Curve_xlnb1")
 metadata/_custom_type_script = "uid://rs2q6vbxc246"
 
-[sub_resource type="Resource" id="Resource_3rlp6"]
+[sub_resource type="Curve" id="Curve_tu74e"]
+_limits = [0.0, 100.0, 0.0, 20.0]
+_data = [Vector2(0, 21.095886), 0.0, 0.0, 0, 0, Vector2(1e-05, 14.520546), 0.0, 0.0, 0, 0, Vector2(9.154228, 63.835617), 0.31362462, 0.31362462, 0, 0, Vector2(20, 87.91774), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Curve" id="Curve_xl0j7"]
+_limits = [0.0, 100.0, 0.0, 50.0]
+_data = [Vector2(0, 1), 0.0, 0.95655644, 0, 1, Vector2(29.975124, 29.672897), 1.5080954, 1.5080954, 0, 0, Vector2(38.432835, 71.26168), 2.4044857, 2.4044857, 0, 0, Vector2(50, 100), 0.006937736, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="Resource" id="Resource_tu74e"]
 script = ExtResource("4_3rlp6")
-value_name = 5
-value_graph = SubResource("Curve_27ga2")
+value_name = 2
+value_graph = SubResource("Curve_xl0j7")
 metadata/_custom_type_script = "uid://rs2q6vbxc246"
 
 [node name="Game UI" type="Control" unique_id=1506094390]
@@ -91,6 +97,9 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ue6oa")
+
+[node name="Resources" type="Node" parent="." unique_id=1754899686]
+script = ExtResource("2_obik5")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1507424105]
 layout_mode = 1
@@ -112,84 +121,120 @@ layout_mode = 2
 size_flags_horizontal = 3
 
 [node name="SubViewportContainer" type="SubViewportContainer" parent="MarginContainer/HBoxContainer/AspectRatioContainer" unique_id=647725598]
-custom_minimum_size = Vector2(512, 512)
 layout_mode = 2
+stretch = true
 
 [node name="Arena View" parent="MarginContainer/HBoxContainer/AspectRatioContainer/SubViewportContainer" unique_id=527356150 instance=ExtResource("2_oaw30")]
 unique_name_in_owner = true
-size = Vector2i(616, 616)
+size = Vector2i(496, 496)
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=868024504]
-custom_minimum_size = Vector2(512, 0)
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=646033775]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/MarginContainer" unique_id=868024504]
 layout_mode = 2
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=185722744]
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=185722744]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer2" unique_id=1181300538]
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2" unique_id=1181300538]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
 text = "Resources"
 horizontal_alignment = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer2" unique_id=571976420]
+[node name="VBoxContainer" type="HBoxContainer" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2" unique_id=1570330935]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer2/VBoxContainer" unique_id=1032478519]
+[node name="PlantSoulLabel" type="Label" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer" unique_id=1032478519]
 layout_mode = 2
-text = "Test: 0"
+size_flags_horizontal = 3
+text = "Plant Souls: 0"
+horizontal_alignment = 1
+script = ExtResource("4_xlnb1")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=2024685525]
+[node name="UndeadSoulLabel" type="Label" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer" unique_id=199480324]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Undead Souls: 0"
+horizontal_alignment = 1
+script = ExtResource("5_vealc")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=2024685525]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer" unique_id=496416009]
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer" unique_id=496416009]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
 text = "Upgrades"
 horizontal_alignment = 1
 
-[node name="Upgrades" type="HBoxContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer" unique_id=112786208]
+[node name="Upgrades" type="HBoxContainer" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer" unique_id=112786208]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+
+[node name="HBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Upgrades" unique_id=1468040341]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="HBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer/Upgrades" unique_id=1468040341]
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Upgrades/HBoxContainer" unique_id=1147329870]
 layout_mode = 2
+text = "Plant Souls"
+horizontal_alignment = 1
 
-[node name="Test" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer/Upgrades/HBoxContainer" unique_id=77812569 instance=ExtResource("3_mj8uy")]
+[node name="Move" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Upgrades/HBoxContainer" unique_id=788070814 instance=ExtResource("3_mj8uy")]
 layout_mode = 2
-upgrade_name = "Tester"
-affects = Array[ExtResource("4_3rlp6")]([SubResource("Resource_mj8uy")])
-cost_graph = SubResource("Curve_6lkhw")
+upgrade_name = "Summer Breeze (Move)"
+affects = Array[ExtResource("4_3rlp6")]([SubResource("Resource_444vf")])
+cost_graph = SubResource("Curve_d6n2q")
 
-[node name="Blade" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer/Upgrades/HBoxContainer" unique_id=892784146 instance=ExtResource("3_mj8uy")]
+[node name="Arena" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Upgrades/HBoxContainer" unique_id=865454045 instance=ExtResource("3_mj8uy")]
 layout_mode = 2
-upgrade_name = "Longer Blade"
-affects = Array[ExtResource("4_3rlp6")]([SubResource("Resource_tu74e")])
+upgrade_name = "Nature's Bounty (Arena Size and Spawn)"
+affects = Array[ExtResource("4_3rlp6")]([SubResource("Resource_3rlp6"), SubResource("Resource_xl0j7")])
+cost_graph = SubResource("Curve_5wnrh")
 
-[node name="Spin and Monsters" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer/Upgrades/HBoxContainer" unique_id=589471803 instance=ExtResource("3_mj8uy")]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Upgrades" unique_id=1899739696]
 layout_mode = 2
-upgrade_name = "Faster spin and spawn"
-affects = Array[ExtResource("4_3rlp6")]([SubResource("Resource_vealc"), SubResource("Resource_xl0j7")])
-cost_graph = SubResource("Curve_tu74e")
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_right = 16
 
-[node name="Panel" type="Panel" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer/Upgrades" unique_id=1344282218]
+[node name="Panel" type="Panel" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Upgrades/MarginContainer" unique_id=1344282218]
+custom_minimum_size = Vector2(5, 0)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="HBoxContainer2" type="VBoxContainer" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer/Upgrades" unique_id=1302529501]
+[node name="HBoxContainer2" type="VBoxContainer" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Upgrades" unique_id=1302529501]
 layout_mode = 2
+size_flags_horizontal = 3
 
-[node name="Just Spin" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer/Upgrades/HBoxContainer2" unique_id=961954726 instance=ExtResource("3_mj8uy")]
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Upgrades/HBoxContainer2" unique_id=1468385180]
 layout_mode = 2
-upgrade_name = "Spin FASTER"
+text = "Undead Souls"
+horizontal_alignment = 1
+
+[node name="Spin" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Upgrades/HBoxContainer2" unique_id=961954726 instance=ExtResource("3_mj8uy")]
+layout_mode = 2
+upgrade_name = "Haunting Winds (Spin)"
 affects = Array[ExtResource("4_3rlp6")]([SubResource("Resource_ltg2s")])
+cost_type = 1
+cost_graph = SubResource("Curve_ltg2s")
 
-[node name="Upgrade" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer/Upgrades/HBoxContainer2" unique_id=788070814 instance=ExtResource("3_mj8uy")]
+[node name="Spin and Monsters" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Upgrades/HBoxContainer2" unique_id=589471803 instance=ExtResource("3_mj8uy")]
 layout_mode = 2
-upgrade_name = "Speedier Move"
-affects = Array[ExtResource("4_3rlp6")]([SubResource("Resource_444vf")])
+upgrade_name = "Summoning (Spawn)"
+affects = Array[ExtResource("4_3rlp6")]([SubResource("Resource_vealc"), SubResource("Resource_xl0j7")])
+cost_type = 1
+cost_graph = SubResource("Curve_tu74e")
 
-[node name="Arena" parent="MarginContainer/HBoxContainer/VBoxContainer/VBoxContainer/Upgrades/HBoxContainer2" unique_id=865454045 instance=ExtResource("3_mj8uy")]
+[node name="Blade" parent="MarginContainer/HBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Upgrades/HBoxContainer2" unique_id=892784146 instance=ExtResource("3_mj8uy")]
 layout_mode = 2
-upgrade_name = "Bigger Arena"
-affects = Array[ExtResource("4_3rlp6")]([SubResource("Resource_3rlp6")])
+upgrade_name = "Undead Vengence (Blade)"
+affects = Array[ExtResource("4_3rlp6")]([SubResource("Resource_tu74e")])
+cost_type = 1
+cost_graph = SubResource("Curve_xl0j7")

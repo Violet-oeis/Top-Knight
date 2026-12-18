@@ -56,4 +56,3 @@ func _physics_process(_delta: float) -> void:
 	south_wall.position = Vector2(size * 0.5, size * 1.5)
 	south_wall.shape.size = Vector2(size*2.0, size)
 	
-	

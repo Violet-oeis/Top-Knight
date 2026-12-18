@@ -184,6 +184,7 @@ y_sort_enabled = true
 script = ExtResource("1_ubfh8")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1584204826]
+visible = false
 offset_right = 40.0
 offset_bottom = 40.0
 
@@ -240,6 +241,8 @@ shape = SubResource("RectangleShape2D_fu4bq")
 position = Vector2(131, 83)
 mass = 10.0
 gravity_scale = 0.0
+contact_monitor = true
+max_contacts_reported = 16
 script = ExtResource("2_444vf")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Swordsman" unique_id=1062199446]
@@ -297,6 +300,11 @@ animation = &"look south"
 node_a = NodePath("..")
 node_b = NodePath("../Sword")
 motor_enabled = true
+
+[node name="Area2D" type="Area2D" parent="Swordsman" unique_id=1953566959]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Swordsman/Area2D" unique_id=1027521973]
+shape = SubResource("CircleShape2D_tu74e")
 
 [node name="MonsterSpawner" type="Node2D" parent="." unique_id=915985795 node_paths=PackedStringArray("target_for_movement")]
 y_sort_enabled = true
